@@ -1,0 +1,7 @@
+.pio
+.idea
+.vscode
+cppcheck-build-dir
+*.exe
+*.layout
+*.depend
