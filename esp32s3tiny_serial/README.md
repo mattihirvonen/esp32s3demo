@@ -8,6 +8,11 @@ Windows require to install proper USB serial port driver to get connection to ES
 Test connection using from Arduino IDE's menus:
 - Tools / Get Board Info
 
+Status: Demo tested to work OK with
+- Arduino IDE v2.3.11
+- Visual Studio Code + PIOARDUINO blugin v 1.4.14
+- https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3
+
 
 ### Serial.println() Firmware BUG
 
@@ -17,6 +22,7 @@ Waveshare-LCD-Touch-4.3 board use hardware serial port for downloading and seria
 Board have external USB serial port adapter chip CH343 for USB connection. Some newer ESP32S3 chip
 variants use software "virtual USB serial port" for downloading and console port.
 - https://cdn-learn.adafruit.com/assets/assets/000/134/549/original/CH343DS1.PDF?1737477957
+- https://docs.espressif.com/projects/esp-idf/en/v5.0/esp32/api-reference/system/internal-unstable.html
 
 
 ### Arduino IDE/CLI
@@ -34,14 +40,13 @@ Other required configuration setting chances for basic development are (from *To
 Suggested configuration changes
 - Tools / Partition Scheme: "**8M with spiffs (3MB APP / 1.5MB SPIFFS)**"
 
-Status: Demo tested to work with
-- Arduino IDE v2.3.11
-- https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3
-
 
 ### PIOARDUINO
 
-Under construction...
+PIOARDUINO is blugin for Visual Studio Code to develop ESP8266/ESP32 processor applications.
+Pioarduino is newer fork from PlatformIO because PlatformIO development do not follow
+enough good Arduino world. Pioarduino use "original" Arduino world's libraries like
+Arduino IDE/CLI does.
 
 
 ### GIT
@@ -58,7 +63,7 @@ NOTE(s):
 
 ### References
 
-Arduino tool compiles (build application) from
+Arduino (and PIOARDUINO) tool compiles (build application) from
 - all files (\*.ino, \*.cpp, \*.h) in files in project's main directory
 - recursively all files which are onder sub directory **src** (\*.cpp and \*.h)
 
