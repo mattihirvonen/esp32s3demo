@@ -1,4 +1,4 @@
-# Tiny Serial Port Demo for ESP32-S3 (Waveshare LCD 4.3")
+# Tiny Serial Port Demo for ESP32-S3 (Firmware Bug - Waveshare LCD 4.3")
 
 This demo is dual mode. Demo can build without source code modifications
 using Arduino IDE/CLI and Visusal Studio Code + PIOARDUINO plugin.

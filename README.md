@@ -11,8 +11,8 @@ NOTE(s):
 - My github repository updates randomly in future !!!
 
 Current projects are:
-- esp32s3tiny_serial
-- esp32s3printf
+- **esp32s3tiny_serial** show firmware bug and work around with *esp_rom_printf()* function
+- **esp32s3printf** show more advanced *printf()* usage vs *esp_rom_printf*
 
 Both Arduino projects are tested to build and run using
 - Arduino IDE(/CLI) v2.3.11
