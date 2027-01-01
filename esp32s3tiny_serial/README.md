@@ -9,6 +9,16 @@ Test connection using from Arduino IDE's menus:
 - Tools / Get Board Info
 
 
+### Serial.println() Firmware BUG
+
+Older ESP32-S3 chips have firmware bug (in espidf tools?). Function **Serial.println()** do not work.
+Demo application replace serial print function using low level function **esp_rom_printf()**.
+Waveshare-LCD-Touch-4.3 board use hardware serial port for downloading and serial port console.
+Board have external USB serial port adapter chip CH343 for USB connection. Some newer ESP32S3 chip
+variants use software "virtual USB serial port" for downloading and console port.
+- https://cdn-learn.adafruit.com/assets/assets/000/134/549/original/CH343DS1.PDF?1737477957
+
+
 ### Arduino IDE/CLI
 
 Arduino IDE/CLI require some configuration settings.
@@ -17,9 +27,12 @@ Select board type "**ESP32S3 Dev Module**". Do NOT select any *Waveshare* module
 
 Other required configuration setting chances for basic development are (from *Tools* sub menus)
 - Tools / Port: <select proper serial port>
-- Tools / USBCDC On Boot: "**Enabled**"
+- Tools / USB CDC On Boot: "**Enabled**"
 - Tools / Flash size: "**16 MB (128 Mbit)**"
 - Tools / PSRAM:  "**OPI PSRAM**"
+
+Suggested configuration changes
+- Tools / Partition Scheme: "**8M with spiffs (3MB APP / 1.5MB SPIFFS)**"
 
 Status: Demo tested to work with
 - Arduino IDE v2.3.11
@@ -43,7 +56,7 @@ NOTE(s):
 - Suggest configure windows to show "hidden" files (to see git configuration files etc...)
 
 
-### Referances
+### References
 
 Arduino tool compiles (build application) from
 - all files (\*.ino, \*.cpp, \*.h) in files in project's main directory
