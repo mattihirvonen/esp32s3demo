@@ -33,14 +33,15 @@ Select board type "**ESP32S3 Dev Module**". Do NOT select any *Waveshare* module
 
 Other required configuration setting chances for basic development are (from *Tools* sub menus)
 
-- Tools / Port: <select proper serial port>
-- Tools / USB CDC On Boot: "**Enabled**"
-- Tools / Flash size: "**16 MB (128 Mbit)**"
-- Tools / PSRAM:  "**OPI PSRAM**"
+Other required configuration setting chances for basic development are (from *Tools* sub menus)
+- Tools/Port: *select proper serial port*
+- Tools/USB CDC On Boot: "**Enabled**"
+- Tools/Flash size: "**16 MB (128 Mbit)**"
+- Tools/PSRAM:  "**OPI PSRAM**"
 
 Suggested configuration changes
 
-- Tools / Partition Scheme: "**8M with spiffs (3MB APP / 1.5MB SPIFFS)**"
+- Tools/Partition Scheme: "**8M with spiffs (3MB APP / 1.5MB SPIFFS)**"
 
 
 ### PIOARDUINO
